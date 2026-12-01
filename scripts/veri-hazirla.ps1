@@ -14,7 +14,10 @@ New-Item -ItemType Directory -Force $veri, $ham | Out-Null
 
 if (-not (Test-Path $arsiv)) {
     Write-Host 'Veri seti indiriliyor (yaklaşık 220 MB)...'
-    Invoke-WebRequest 'https://storage.googleapis.com/download.tensorflow.org/example_images/flower_photos.tgz' -OutFile $arsiv
+    # Windows 10+ ile gelen curl.exe, Windows PowerShell'deki Invoke-WebRequest'ten çok daha hızlıdır.
+    curl.exe -L --fail -o "$arsiv.part" 'https://storage.googleapis.com/download.tensorflow.org/example_images/flower_photos.tgz'
+    if ($LASTEXITCODE -ne 0) { throw 'İndirme başarısız oldu.' }
+    Move-Item "$arsiv.part" $arsiv
 }
 
 if (-not (Test-Path (Join-Path $ham 'flower_photos'))) {
