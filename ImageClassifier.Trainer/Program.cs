@@ -2,6 +2,13 @@
 using ImageClassifier.Core.Services;
 
 // Kullanım: dotnet run --project ImageClassifier.Trainer -- [egitimKlasoru] [testKlasoru] [modelYolu]
+// Doğrulama: dotnet run --project ImageClassifier.Trainer -- --dogrula [testKlasoru] [modelYolu]
+if (args.ElementAtOrDefault(0) == "--dogrula")
+{
+    Environment.ExitCode = PredictorCheck.Run(args.ElementAtOrDefault(1) ?? "data/test", args.ElementAtOrDefault(2) ?? "model/model.zip");
+    return;
+}
+
 var trainFolder = args.ElementAtOrDefault(0) ?? "data/train";
 var testFolder = args.ElementAtOrDefault(1) ?? "data/test";
 var modelPath = args.ElementAtOrDefault(2) ?? "model/model.zip";
