@@ -1,12 +1,12 @@
-using ImageClassifier.Core.Models;
+﻿using ImageClassifier.Core.Models;
 
 namespace ImageClassifier.Core.Services;
 
 /// <summary>Klasör yapısından etiketli görüntü listesi çıkarır: her alt klasörün adı bir etikettir.</summary>
 public static class ImageDataLoader
 {
-    /// <summary>Desteklenen görüntü uzantıları.</summary>
-    public static readonly string[] SupportedExtensions = [".jpg", ".jpeg", ".png", ".bmp"];
+    /// <summary>Desteklenen görüntü uzantıları (modelin TensorFlow çözücüsü BMP/GIF okuyamaz).</summary>
+    public static readonly string[] SupportedExtensions = [".jpg", ".jpeg", ".png"];
 
     public static bool IsSupportedImage(string path) =>
         SupportedExtensions.Contains(Path.GetExtension(path).ToLowerInvariant());
