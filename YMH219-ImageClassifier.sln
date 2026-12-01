@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageClassifier.Core", "ImageClassifier.Core\ImageClassifier.Core.csproj", "{ADB4515C-DA3F-46CC-BCD0-627325EF9101}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageClassifier.Trainer", "ImageClassifier.Trainer\ImageClassifier.Trainer.csproj", "{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageClassifier.App", "ImageClassifier.App\ImageClassifier.App.csproj", "{BA1704D3-9D66-4E1D-B159-169A6E87D445}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ADB4515C-DA3F-46CC-BCD0-627325EF9101}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADB4515C-DA3F-46CC-BCD0-627325EF9101}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADB4515C-DA3F-46CC-BCD0-627325EF9101}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{ADB4515C-DA3F-46CC-BCD0-627325EF9101}.Debug|x64.Build.0 = Debug|Any CPU
+		{ADB4515C-DA3F-46CC-BCD0-627325EF9101}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{ADB4515C-DA3F-46CC-BCD0-627325EF9101}.Debug|x86.Build.0 = Debug|Any CPU
+		{ADB4515C-DA3F-46CC-BCD0-627325EF9101}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADB4515C-DA3F-46CC-BCD0-627325EF9101}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADB4515C-DA3F-46CC-BCD0-627325EF9101}.Release|x64.ActiveCfg = Release|Any CPU
+		{ADB4515C-DA3F-46CC-BCD0-627325EF9101}.Release|x64.Build.0 = Release|Any CPU
+		{ADB4515C-DA3F-46CC-BCD0-627325EF9101}.Release|x86.ActiveCfg = Release|Any CPU
+		{ADB4515C-DA3F-46CC-BCD0-627325EF9101}.Release|x86.Build.0 = Release|Any CPU
+		{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}.Debug|x64.Build.0 = Debug|Any CPU
+		{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}.Debug|x86.Build.0 = Debug|Any CPU
+		{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}.Release|x64.ActiveCfg = Release|Any CPU
+		{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}.Release|x64.Build.0 = Release|Any CPU
+		{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}.Release|x86.ActiveCfg = Release|Any CPU
+		{B8101F83-F5D8-4124-9B3F-70DCAF5B6D76}.Release|x86.Build.0 = Release|Any CPU
+		{BA1704D3-9D66-4E1D-B159-169A6E87D445}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA1704D3-9D66-4E1D-B159-169A6E87D445}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA1704D3-9D66-4E1D-B159-169A6E87D445}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{BA1704D3-9D66-4E1D-B159-169A6E87D445}.Debug|x64.Build.0 = Debug|Any CPU
+		{BA1704D3-9D66-4E1D-B159-169A6E87D445}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{BA1704D3-9D66-4E1D-B159-169A6E87D445}.Debug|x86.Build.0 = Debug|Any CPU
+		{BA1704D3-9D66-4E1D-B159-169A6E87D445}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA1704D3-9D66-4E1D-B159-169A6E87D445}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA1704D3-9D66-4E1D-B159-169A6E87D445}.Release|x64.ActiveCfg = Release|Any CPU
+		{BA1704D3-9D66-4E1D-B159-169A6E87D445}.Release|x64.Build.0 = Release|Any CPU
+		{BA1704D3-9D66-4E1D-B159-169A6E87D445}.Release|x86.ActiveCfg = Release|Any CPU
+		{BA1704D3-9D66-4E1D-B159-169A6E87D445}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
