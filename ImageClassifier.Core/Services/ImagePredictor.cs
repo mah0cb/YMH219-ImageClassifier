@@ -29,6 +29,19 @@ public sealed class ImagePredictor : IDisposable
         return new PredictionResult(imagePath, scores);
     }
 
+    /// <summary>Klasördeki (alt klasörler dahil) tüm desteklenen görselleri sırayla tahmin eder.</summary>
+    /// <param name="progress">Her görselden sonra işlenen dosya adını bildirir.</param>
+    public List<PredictionResult> PredictFolder(string folder, IProgress<string>? progress = null)
+    {
+        var results = new List<PredictionResult>();
+        foreach (var file in Directory.EnumerateFiles(folder, "*", SearchOption.AllDirectories).Where(ImageDataLoader.IsSupportedImage).Order())
+        {
+            results.Add(Predict(file));
+            progress?.Report(file);
+        }
+        return results;
+    }
+
     /// <summary>Modelin ham çıktısı (doğrulama için).</summary>
     public ModelOutput PredictRaw(string imagePath) => _engine.Predict(new ModelInput { ImagePath = imagePath });
 

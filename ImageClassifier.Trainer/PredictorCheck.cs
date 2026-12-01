@@ -25,6 +25,19 @@ static class PredictorCheck
             if (result.Label == image.Label) correct++;
         }
 
+        // Toplu tahmin tek tek tahminle aynı sayıda sonuç vermeli; CSV başlık + her sonuç için bir satır içermeli.
+        var batch = predictor.PredictFolder(testFolder);
+        var csvPath = Path.Combine(Path.GetTempPath(), "imageclassifier-dogrulama.csv");
+        CsvExporter.Save(csvPath, batch, predictor.ClassNames);
+        var csvLines = File.ReadAllLines(csvPath);
+        if (batch.Count != images.Count || csvLines.Length != batch.Count + 1 || csvLines[0].Split(';').Length != 3 + predictor.ClassNames.Count)
+        {
+            problems++;
+            Console.WriteLine($"TOPLU/CSV HATASI: toplu={batch.Count} csvSatır={csvLines.Length} başlık={csvLines[0]}");
+        }
+        Console.WriteLine($"CSV örnek satır: {csvLines[1]}");
+        File.Delete(csvPath);
+
         Console.WriteLine($"Sınıflar: {string.Join(", ", predictor.ClassNames)}");
         Console.WriteLine($"ImagePredictor doğruluğu: {correct}/{images.Count} ({(double)correct / images.Count:P1}), tutarsızlık: {problems}");
         return problems == 0 ? 0 : 1;
